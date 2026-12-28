@@ -61,6 +61,14 @@ export const routes: RoutesWithMeta = [
         loadComponent: () => import('./load-screens/cogent-load-pulse/cogent-load-pulse.component').then(r => r.CogentLoadPulseComponent)
     },
     {
+        path: 'new-years-2027',
+        category: 'Load Screens',
+        title: 'New Years 2027',
+        subcategory: 'Winter',
+        icon: 'celebration',
+        loadComponent: () => import('./load-screens/new-years-2027/new-years-2027.component').then(r => r.NewYears2027Component)
+    },
+    {
         path: 'new-years-2026',
         category: 'Load Screens',
         title: 'New Years 2026',
