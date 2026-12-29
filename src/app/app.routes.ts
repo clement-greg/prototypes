@@ -641,6 +641,14 @@ export const routes: RoutesWithMeta = [
         loadComponent: () => import('./load-screens/cogent-load-christmas-claymation/cogent-load-christmas-claymation.component').then(r => r.CogentLoadChristmasClaymationComponent),
     },
     {
+        path: 'cogent-load-arizona-valentine',
+        title: 'Arizona Valentine',
+        category: 'Load Screens',
+        subcategory: 'Spring',
+        icon: 'favorite',
+        loadComponent: () => import('./load-screens/cogent-load-arizona-valentine/cogent-load-arizona-valentine.component').then(r => r.CogentLoadArizonaValentineComponent),
+    },
+    {
         path: '',
         title: 'Main Menu',
         category: 'Navigation',
