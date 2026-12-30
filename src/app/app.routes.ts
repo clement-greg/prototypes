@@ -199,6 +199,14 @@ export const routes: RoutesWithMeta = [
         loadComponent: () => import('./load-screens/cogent-load-st-patricks/cogent-load-st-patricks.component').then(r => r.CogentLoadStPatricksComponent),
     },
     {
+        path: 'cogent-load-st-patricks-2',
+        category: 'Load Screens',
+        title: 'St Patricks-2',
+        subcategory: 'Spring',
+        icon: 'local_florist',
+        loadComponent: () => import('./load-screens/cogent-load-st-patricks-2/cogent-load-st-patricks-2.component').then(r => r.CogentLoadStPatricks2Component),
+    },
+    {
         path: 'cogent-load-valentines-day',
         category: 'Load Screens',
         title: 'Valentines Day-1',
